@@ -1,7 +1,7 @@
-# -autonomous-research-agent
 # 🤖 Autonomous Research & Outreach Agent (LangGraph)
 
-🔗 **Live Demo:** [Add your Streamlit Cloud URL after deploying below]
+🔗 **Live Demo:** [https://7kzcbsigcv3mflin9f36pc.streamlit.app/](https://7kzcbsigcv3mflin9f36pc.streamlit.app/)  
+📖 **Visual Walkthrough:** [View DEMO.md](DEMO.md)
 
 ## Overview
 A multi-step **Agentic AI workflow** built with **LangGraph**, **Google Gemini**, and **FastAPI**. Given a target company and decision-maker role, the agent autonomously searches the web, synthesizes key business intelligence, runs a Pydantic self-reflection fact-check (looping back to gather deeper data if needed), logs runs to a relational database, and drafts a personalized B2B outreach email.
