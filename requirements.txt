@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+streamlit
+langgraph
+langchain
+langchain-google-genai
+langchain-community
+duckduckgo-search
+ddgs
+beautifulsoup4
+requests
+pydantic
+python-dotenv
